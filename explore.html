@@ -172,7 +172,7 @@
     </div>
   </nav>
   <!-- nav ends -->
-  <header class="container-fluid pt-4 d-flex gap-3">
+  <header class="container-fluid pt-4  pb-4 d-flex gap-3 position-sticky">
     <button
       class="btn border-secondary-subtle d-flex gap-2 rounded-pill px-4 align-items-center justify-content-center">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 15"
@@ -207,7 +207,7 @@
           </g>
         </svg>
       </div>
-      <form class="SearchTypeahead-searchForm-Qsy SearchTypeahead-inputOutline-Vg_" action="/search/projects"
+      <form class="SearchTypeahead-searchForm-Qsy SearchTypeahead-inputOutline-Vg_ w-25" action="/search/projects"
         aria-label="Search Behance">
         <label for="search" class="">
           <input type="search" name="search" autocomplete="off" autocapitalize="off"
@@ -220,16 +220,16 @@
       <div class="d-flex align-items-center justify-content-center">
         <a href=""
           class="btn bg-white rounded-pill border-secondary-subtle fw-semibold px-3 py-2 text-decoration-none text-black">Projects</a>
-        <a href="" class="text-decoration-none text-secondary btn bg-none fw-semibold ">People</a>
-        <a href="" class="text-decoration-none text-secondary btn bg-none fw-semibold ">Assests</a>
-        <a href="" class="text-decoration-none text-secondary btn bg-none fw-semibold ">Images</a>
-        <div>
-          <div class="v-divider d-flex align-self-center justify-self-center"></div>
-          <button>
+        <a href="" class="text-decoration-none text-secondary btn bg-none fw-bold ">People</a>
+        <a href="" class="text-decoration-none text-secondary btn bg-none fw-bold ">Assets</a>
+        <a href="" class="text-decoration-none text-secondary btn bg-none fw-bold ">Images</a>
+        <div class="d-flex align-items-center justify-content-center ms-2">
+          <div class="v-divider d-flex me-4"></div>
+          <button class="btn p-0 d-flex align-items-center">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 23 20"
               aria-labelledby="IconBase-title-v-0-0-0-0-0-0-5-0-0-2-1-2-8-0-0-0 IconBase-description-v-0-0-0-0-0-0-5-0-0-2-1-2-8-0-0-0"
               role="graphics-symbol img" width="20" height="20" fill="#707070"
-              class="ExploreSearchOptions-uploadFileIcon-Se5" aria-hidden="true"
+              class="ExploreSearchOptions-uploadFileIcon-Se5 mt-0" aria-hidden="true"
               data-iid="v-0-0-0-0-0-0-5-0-0-2-1-2-8-0-0-0">
               <title id="IconBase-title-v-0-0-0-0-0-0-5-0-0-2-1-2-8-0-0-0"></title>
               <desc id="IconBase-description-v-0-0-0-0-0-0-5-0-0-2-1-2-8-0-0-0">baseIcon</desc>
@@ -243,9 +243,1127 @@
         </div>
       </div>
     </div>
+    <button class="btn d-flex align-items-center gap-2 ms-2">
+      <svg xmlns="http://www.w3.org/2000/svg" width="20px" height="14px" viewBox="0 0 20 14"
+        class="ExploreSortDropdown-icon-qeh text-secondary">
+        <path fill-rule="evenodd" clip-rule="evenodd"
+          d="M1.098.36A.66.66 0 0 0 .64.713a.66.66 0 0 0 .002.527.61.61 0 0 0 .48.36c.18.028 17.578.028 17.758-.001a.62.62 0 0 0 .478-.359.5.5 0 0 0 .051-.27c0-.134-.009-.177-.054-.264a.68.68 0 0 0-.315-.304L18.93.35 10.06.347C5.181.346 1.149.352 1.098.36M2.91 4.388a.64.64 0 0 0-.393.332c-.066.127-.068.43-.003.551a.8.8 0 0 0 .302.293l.094.046h14.18l.095-.046a.62.62 0 0 0 .352-.604.62.62 0 0 0-.365-.544l-.102-.046-7.04-.004c-5.638-.003-7.056.002-7.12.022M4.734 8.42a.6.6 0 0 0-.304.247.622.622 0 0 0 .268.91l.112.053h10.38l.112-.052a.623.623 0 0 0 .268-.911.6.6 0 0 0-.31-.248c-.098-.038-.213-.039-5.265-.038-5.005.001-5.168.002-5.261.039m2.605 3.98a.63.63 0 0 0-.518.735c.029.142.06.204.153.307.097.107.211.17.355.197.167.03 5.178.03 5.342 0a.53.53 0 0 0 .311-.153c.166-.15.24-.37.197-.58a.62.62 0 0 0-.369-.46l-.12-.056-2.63-.003c-1.447-.001-2.671.004-2.721.013">
+        </path>
+      </svg>
+      <span class="fs-5 fw-bold align-items-center justify-content-center">Recommended
+        <span>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 125.8 291.6"
+            class="FilterValue-icon-O9c ExploreSortDropdown-customTriangleIconStyle-S_D">
+            <path d="M88.6 145.8l-70-81.1v162.2z"></path>
+          </svg>
+        </span>
+      </span>
+    </button>
 
   </header>
 
+  <div class=" px-2 py-1 d-flex gap-4 scroll position-sticky">
+    <button class="btn rounded-3 we py-3 fs-5 text-light fw-bold d-flex align-items-center gap-2"
+      style="background-image: url(./images/category-1.webp); ">
+      <img src="./Icons/line-md--star.svg" alt="">
+      For You
+    </button>
+    <button class="btn rounded-3 we  fs-5  px-4 text-light fw-bold d-flex align-items-center gap-1 "
+      style="background-image: url(./images/category-2.webp);">
+      <img src="./Icons/mdi-light--heart.svg" alt="">
+      Following
+    </button>
+    <button class="btn rounded-3 we  fs-5 text-light fw-bold d-flex align-items-center gap-2 px-5"
+      style="background-image: url(./images/category-3.jpg); ">
+      <img src="./Icons/game-icons--laurels.svg" alt="" width="15px" height="15px">
+      Best of Behance
+    </button>
+    <button class="btn rounded-3 we px-4 fs-5 text-light fw-bold d-flex align-items-center gap-1"
+      style="background-image: url(./images/category-4.png); ;">
+      Graphic Design
+
+    </button>
+    <button class="btn rounded-3 we px-4 fs-5 text-light fw-bold d-flex align-items-center gap-1"
+      style="background-image: url(./images/category-5.jpg);">
+      Photography
+    </button>
+    <button class="btn rounded-3 we px-4 fs-5 text-light fw-bold d-flex align-items-center gap-1"
+      style="background-image: url(./images/category-6.jpg);">
+      Illustration
+    </button>
+    <button class="btn rounded-3 we px-4 fs-5 text-light fw-bold d-flex align-items-center gap-1"
+      style="background-image: url(./images/category-7.png);">
+      3D Art
+    </button>
+    <button class="btn rounded-3 we px-4 fs-5 text-light fw-bold d-flex align-items-center gap-1"
+      style="background-image: url(./images/category-8.jpg); ">
+      UI/UX
+    </button>
+    <button class="btn rounded-3 we px-4 fs-5 text-light fw-bold d-flex align-items-center gap-1"
+      style="background-image: url(./images/category-9.png);">
+      Motion
+    </button>
+    <button class="btn rounded-3 we px-4 fs-5 text-light fw-bold d-flex align-items-center gap-1"
+      style="background-image: url(./images/category-10.jpg);">
+      Architecture
+    </button>
+    <button class="btn rounded-3 we px-4 fs-5 text-light fw-bold d-flex align-items-center gap-1"
+      style="background-image: url(./images/category-1.webp);">
+      Product Design
+    </button>
+    <button class="btn rounded-3 we px-4 fs-5 text-light fw-bold d-flex align-items-center gap-1"
+      style="background-image: url(./images/category-2.webp);">
+      Fashion
+    </button>
+    <button class="btn rounded-3 we px-4 fs-5 text-light fw-bold d-flex align-items-center gap-1"
+      style="background-image: url(./images/category-3.jpg);">
+      Advertisement
+    </button>
+
+    <button class="btn rounded-3 we px-4 fs-5 text-light fw-bold d-flex align-items-center gap-1"
+      style="background-image: url(./images/category-4.png);">
+      Fine Arts
+    </button>
+    <button class="btn rounded-3 we px-4 fs-5 text-light fw-bold d-flex align-items-center gap-1"
+      style="background-image: url(./images/category-5.jpg);">
+      Crafts
+    </button>
+    <button class="btn rounded-3 we px-4 fs-5 text-light fw-bold d-flex align-items-center gap-1"
+      style="background-image: url(./images/category-6.jpg);">
+      Game Design
+    </button>
+    <button class="btn rounded-3 we px-4 fs-5 text-light fw-bold d-flex align-items-center gap-1"
+      style="background-image: url(./images/category-7.png);">
+      Sound
+    </button>
+    <button class="btn rounded-3 we px-4 fs-5 text-light fw-bold d-flex align-items-center gap-1"
+      style="background-image: url(./images/category-8.jpg);">
+      Creative Challenges
+    </button>
+    <button class="btn rounded-3 we px-4 fs-5 text-light fw-bold d-flex align-items-center gap-1"
+      style="background-image: url(./images/category-9.png);">
+      Photoshop
+    </button>
+    <button class="btn rounded-3 we px-4 fs-5 text-light fw-bold d-flex align-items-center gap-1"
+      style="background-image: url(./images/category-10.jpg);">
+      Lightroom
+    </button>
+    <button class="btn rounded-3 we px-4 fs-5 text-light fw-bold d-flex align-items-center gap-1"
+      style="background-image: url(./images/category-1.webp);">
+      Illustrator
+    </button>
+    <button class="btn rounded-3 we px-4 fs-5 text-light fw-bold d-flex align-items-center gap-1"
+      style="background-image: url(./images/category-2.webp);">
+      InDesign
+    </button>
+    <button class="btn rounded-3 we px-4 fs-5 text-light fw-bold d-flex align-items-center gap-1"
+      style="background-image: url(./images/category-3.jpg);">
+      XD
+    </button>
+    <button class="btn rounded-3 we px-4 fs-5 text-light fw-bold d-flex align-items-center gap-1"
+      style="background-image: url(./images/category-4.png);">
+      Premiere Pro
+    </button>
+    <button class="btn rounded-3 we px-4 fs-5 text-light fw-bold d-flex align-items-center gap-1"
+      style="background-image: url(./images/category-5.jpg);">
+      After Effects
+    </button>
+    <button class="btn rounded-3 we px-4 fs-5 text-light fw-bold d-flex align-items-center gap-1"
+      style="background-image: url(./images/category-4.png);">
+      Illustrator Draw
+    </button>
+
+
+  </div>
+
+  <main>
+    <div class="container-fluid py-1 m-0 g-4 row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4">
+      <div class=" col">
+        <div class=" card border-0"
+          style="background-image: url(./images/img-1.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">Mask Co</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Jo Cutri Studio</p>
+              <div
+                class="signbtn fw-bold text-light rounded-3 d-flex align-items-center justify-content-center py-0 px-1 m-0">
+                PRO</div>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">341</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">3.2K</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class=" card border-0"
+          style="background-image: url(./images/img-2.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">Winter Campus</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Tavo Montanez</p>
+              <div
+                class="signbtn fw-bold text-light rounded-3 d-flex align-items-center justify-content-center py-0 px-1 m-0">
+                PRO</div>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">34</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">117</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class=" card border-0 py-5 px-5 d-flex justify-content-center"
+          style="background-image: url(./images/hero\ sec.webp); height: 250px; background-size: cover; background-position: center;">
+          <h2 class="text-light text-center text-break ">Boost Your Best Work Where It Matters</h2>
+          <div class="d-flex align-items-center justify-content-center mt-3">
+            <a href="index.html" class="btn btn-light border-0  fw-bold fs-5 rounded-pill px-4 py-2 me-4 ">Start
+              Free
+              Trial</a>
+          </div>
+        </div>
+        <h3 class="fs-5 fw-bold mb-0">Winter Campus</h3>
+      </div>
+      <div class=" col">
+        <div class="  py-5 card border-0"
+          style="background-image: url(./images/img-4.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">Bounce</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Russ Gray</p>
+            </div>
+          </div>
+          <div class="d-flex align-items-center ">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">374</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">3K</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class="  py-5 card border-0"
+          style="background-image: url(./images/img-5.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">Volt Branding Design</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Antony Creative</p>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">895</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">7.3K</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class="  py-5 card border-0"
+          style="background-image: url(./images/img-6.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">Childhood Feelings</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Phoebe Sun</p>
+              <div
+                class="signbtn fw-bold text-light rounded-3 d-flex align-items-center justify-content-center py-0 px-1 m-0">
+                PRO</div>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">341</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">3.2K</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class="  py-5 card border-0"
+          style="background-image: url(./images/img-8.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">Disco Illustration</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Zhiying Lee</p>
+              <div
+                class="signbtn fw-bold text-light rounded-3 d-flex align-items-center justify-content-center py-0 px-1 m-0">
+                PRO</div>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">196</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">977</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class="  py-5 card border-0"
+          style="background-image: url(./images/img-20.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">
+              Nature
+            </h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Jona Sbarzaglia</p>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">532</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">4.5K</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class="  py-5 card border-0"
+          style="background-image: url(./images/img-10.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">Studio 7.8 Identity Design</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Hi losdibujitosdepablo</p>
+              <div
+                class="signbtn fw-bold text-light rounded-3 d-flex align-items-center justify-content-center py-0 px-1 m-0">
+                PRO</div>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">61</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">328</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class="  py-5 card border-0"
+          style="background-image: url(./images/img-11.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">School Illustrations</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Elon Bruce</p>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">431</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">4K</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class="  py-5 card border-0"
+          style="background-image: url(./images/img-12.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">Modelling Shot</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Veronika Kulish</p>
+              <div
+                class="signbtn fw-bold text-light rounded-3 d-flex align-items-center justify-content-center py-0 px-1 m-0">
+                PRO</div>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">1.2K</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">11K</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class="  py-5 card border-0"
+          style="background-image: url(./images/img-13.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">Vitalmusk</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Cezar Berje</p>
+              <div
+                class="signbtn fw-bold text-light rounded-3 d-flex align-items-center justify-content-center py-0 px-1 m-0">
+                PRO</div>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">303</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">1.9K</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class="  py-5 card border-0"
+          style="background-image: url(./images/img-14.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">Posicionados</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Monday Creative</p>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">106</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">678</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class="  py-5 card border-0"
+          style="background-image: url(./images/img-15.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">
+              Dark Tobacco Sandalwood
+            </h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Vu Pham</p>
+              <div
+                class="signbtn fw-bold text-light rounded-3 d-flex align-items-center justify-content-center py-0 px-1 m-0">
+                PRO</div>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">178</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">987</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class="  py-5 card border-0"
+          style="background-image: url(./images/img-16.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">Cero</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Tunnel Ag.</p>
+              <div
+                class="signbtn fw-bold text-light rounded-3 d-flex align-items-center justify-content-center py-0 px-1 m-0">
+                PRO</div>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">1.7K</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">15.5K</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class="  py-5 card border-0"
+          style="background-image: url(./images/img-17.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">Primal Power</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Jo Cutri Studio</p>
+              <div
+                class="signbtn fw-bold text-light rounded-3 d-flex align-items-center justify-content-center py-0 px-1 m-0">
+                PRO</div>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">200</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">537</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class="  py-5 card border-0"
+          style="background-image: url(./images/img-18.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">Vello Marino</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Ahmen Yasin</p>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">341</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">3.2K</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class="  py-5 card border-0"
+          style="background-image: url(./images/img-19.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">Travellers Drawing</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Siri Lee</p>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">341</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">3.2K</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class="  py-5 card border-0"
+          style="background-image: url(./images/img-20.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">Meditations</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Laura Nunes</p>
+              <div
+                class="signbtn fw-bold text-light rounded-3 d-flex align-items-center justify-content-center py-0 px-1 m-0">
+                PRO</div>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">340</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">3.5K</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class="  py-5 card border-0"
+          style="background-image: url(./images/img-21.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">Purple Identity Design</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">YouWorkForThem</p>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">341</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">3.2K</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class="  py-5 card border-0"
+          style="background-image: url(./images/img-22.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">Ghostly Illustations</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Diego Marmolejo</p>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">341</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">3.2K</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class="  py-5 card border-0"
+          style="background-image: url(./images/img-23.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">Pearls</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Fermento Studio</p>
+              <div
+                class="signbtn fw-bold text-light rounded-3 d-flex align-items-center justify-content-center py-0 px-1 m-0">
+                PRO</div>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">341</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">3.2K</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class="  py-5 card border-0"
+          style="background-image: url(./images/img-24.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">Ecomover</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Sabaco</p>
+              <div
+                class="signbtn fw-bold text-light rounded-3 d-flex align-items-center justify-content-center py-0 px-1 m-0">
+                PRO</div>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">341</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">3.2K</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class="  py-5 card border-0"
+          style="background-image: url(./images/img-25.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">Noise</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Masha Shebko</p>
+              <div
+                class="signbtn fw-bold text-light rounded-3 d-flex align-items-center justify-content-center py-0 px-1 m-0">
+                PRO</div>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">341</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">3.2K</span>
+          </div>
+        </div>
+      </div>
+
+      <div class=" col">
+        <div class="  py-5 card border-0"
+          style="background-image: url(./images/img-26.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">GreenIcons Mocks</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Bertug Bilgin</p>
+              <div
+                class="signbtn fw-bold text-light rounded-3 d-flex align-items-center justify-content-center py-0 px-1 m-0">
+                PRO</div>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">341</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">3.2K</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class="  py-5 card border-0"
+          style="background-image: url(./images/img-5.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">Volt max</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Volcanoes</p>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">341</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">3.2K</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class="  py-5 card border-0"
+          style="background-image: url(./images/img-1.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0">Faces</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Muschino</p>
+              <div
+                class="signbtn fw-bold text-light rounded-3 d-flex align-items-center justify-content-center py-0 px-1 m-0">
+                PRO</div>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">341</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">3.2K</span>
+          </div>
+        </div>
+      </div>
+      <div class=" col">
+        <div class=" py-5 card border-0"
+          style="background-image: url(./images/img-2.webp); height: 250px; background-size: cover;"></div>
+        <div class="d-flex justify-content-between mt-2">
+          <div class="">
+            <h3 class="fs-5 fw-bold mb-0"> SCo</h3>
+            <div class="d-flex align-items-center gap-2">
+              <p class="">Jo Studio</p>
+              <div
+                class="signbtn fw-bold text-light rounded-3 d-flex align-items-center justify-content-center py-0 px-1 m-0">
+                PRO</div>
+            </div>
+          </div>
+          <div class="d-flex align-items-center">
+            <img src="./Icons/mdi--like.svg" alt="">
+            <span class="fw-bold ms-1">341</span>
+            <img src="./Icons/tabler--eye-filled.svg" alt="" class="ms-3">
+            <span class="fw-bold ms-1">3.2K</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <section class="mt-5 pt-5 d-flex flex-column align-items-center mb-5">
+    <h2 class="text-center text-black fw-semibold fs-4 ">Sign in to search the world's largest <br> creative network
+    </h2>
+    <div style="width: 250px;" class="mt-3 mb-5">
+      <div class=" d-flex flex-column align-items-center justify-content-center">
+        <button class="btn border-2 border-secondary-subtle py-3 px-5 bg-white rounded-pill mb-3">Continue with
+          Google</button>
+        <button class="btn border-2 border-secondary-subtle py-3 px-5 bg-white rounded-pill mb-3">Continue with
+          Facebook</button>
+        <button class="btn border-2 border-secondary-subtle py-3 px-5 bg-white rounded-pill mb-3"> Continue with
+          Apple</button>
+      </div>
+    </div>
+  </section>
+
+
+  <footer>
+    <footer>
+      <div class="container-fluid bg-white px-5 d-flex align-items-center position-fixed bottom-0">
+        <div class="d-flex align-items-center me-auto p">
+          <button class="btn text-secondary fw-bold fs-5 align-items-center m-0 p-0 ">More Behance</button>
+          <button class="btn text-secondary fw-bold fs-5"> English</button>
+          <div></div>
+          <ul class="ul d-flex mt-4 gap-5">
+            <li>
+              <a href="" class="text-decoration-none  ">
+                <p class="  fw-bold fs-5" style="color: gray;">Privacy</p>
+              </a>
+            </li>
+            <li>
+              <a href="" class="text-decoration-none ul2 
+                  ">
+                <p class=" text-secondary fw-bold fs-5">Community</p>
+              </a>
+            </li>
+            <li>
+              <a href="" class="text-decoration-none ul2 ">
+                <p class=" text-secondary fw-bold fs-5">Cookie Preferences</p>
+              </a>
+            </li>
+            <li>
+              <a href="art" class="text-decoration-none ul2 ">
+                <p class=" text-secondary fw-bold fs-5">Do not share or sell my personal information</p>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 15.619"
+          aria-labelledby="IconBase-title-v-0-0-0-0-0-0-4-23-0-0-0-0 IconBase-description-v-0-0-0-0-0-0-4-23-0-0-0-0"
+          role="graphics-symbol img" width="100%" height="100%"
+          class="PrimaryNav-icon-r_Px PrimaryNav-fullAdobeLogo-qFK p-0 ms-auto" aria-hidden="true"
+          data-iid="v-0-0-0-0-0-0-4-23-0-0-0-0">
+          <title id="IconBase-title-v-0-0-0-0-0-0-4-23-0-0-0-0">Adobe, Inc.</title>
+          <desc id="IconBase-description-v-0-0-0-0-0-0-4-23-0-0-0-0"></desc>
+          <g><!--[-->
+            <path
+              d="M179.682,34.616l-.647,2a.145.145,0,0,1-.148.107h-1.564c-.094,0-.122-.053-.107-.132l2.7-7.78a2.513,2.513,0,0,0,.132-.823.089.089,0,0,1,.081-.094h2.157c.067,0,.094.013.108.081l3.06,8.629c.026.067.013.12-.067.12h-1.75a.132.132,0,0,1-.149-.094l-.688-2.009ZM182.3,32.93c-.264-.89-.808-2.522-1.058-3.479h-.013c-.216.9-.7,2.38-1.058,3.479Z"
+              transform="translate(-153.778 -24.202)"></path>
+            <path
+              d="M241.14,28.636a3.573,3.573,0,0,1,3.91-3.541c.107,0,.242.015.444.028V22.46a.085.085,0,0,1,.094-.094h1.7c.067,0,.081.026.081.081v7.969a7.51,7.51,0,0,0,.054.984c0,.067-.013.094-.094.122a6.793,6.793,0,0,1-2.657.538A3.226,3.226,0,0,1,241.14,28.636Zm4.355-1.915a1.389,1.389,0,0,0-.5-.067,1.8,1.8,0,0,0-1.928,1.887,1.687,1.687,0,0,0,1.793,1.915,1.9,1.9,0,0,0,.633-.081Z"
+              transform="translate(-209.252 -19.408)"></path>
+            <path
+              d="M303.016,46.411a3.328,3.328,0,1,1-6.646.041,3.3,3.3,0,0,1,3.356-3.492A3.212,3.212,0,0,1,303.016,46.411Zm-4.746.015c0,1.19.553,1.941,1.455,1.941.783,0,1.375-.674,1.375-1.915,0-1.058-.431-1.928-1.455-1.928C298.864,44.524,298.27,45.225,298.27,46.426Z"
+              transform="translate(-257.179 -37.279)"></path>
+            <path
+              d="M356.658,22.37c.108,0,.132.013.132.108v2.764a4.3,4.3,0,0,1,1.135-.144,3.086,3.086,0,0,1,3.236,3.209,3.743,3.743,0,0,1-4.044,3.761A7.063,7.063,0,0,1,355,31.759a.156.156,0,0,1-.081-.132V22.464c0-.067.026-.094.094-.094Zm.926,4.314a2.71,2.71,0,0,0-.793.108v3.654a2.064,2.064,0,0,0,.5.054,1.856,1.856,0,0,0,1.954-2.023,1.58,1.58,0,0,0-1.656-1.792Z"
+              transform="translate(-307.986 -19.412)"></path>
+            <path
+              d="M409.443,46.941c.067.768.607,1.4,1.928,1.4a4.176,4.176,0,0,0,1.658-.309c.041-.028.081-.013.081.067v1.28c0,.1-.026.132-.094.163a4.53,4.53,0,0,1-2.063.4,3.161,3.161,0,0,1-3.424-3.41,3.286,3.286,0,0,1,3.262-3.56,2.748,2.748,0,0,1,2.844,2.909,4.281,4.281,0,0,1-.067.9.114.114,0,0,1-.107.107,12.3,12.3,0,0,1-1.39.054Zm1.753-1.308a4.486,4.486,0,0,0,.674-.026v-.1a1.1,1.1,0,0,0-1.147-1.058,1.278,1.278,0,0,0-1.295,1.19Z"
+              transform="translate(-353.639 -37.288)"></path>
+            <path d="M84.13,0h6.523V15.619Z" transform="translate(-73.005)"></path>
+            <path d="M6.529,0H0V15.619Z"></path>
+            <path d="M48.032,43.53l4.156,9.862H49.465l-1.243-3.141H45.18Z" transform="translate(-39.205 -37.774)">
+            </path><!--]-->
+          </g>
+        </svg>
+      </div>
+      <div
+        class="container-fluid bg-secondary-subtle align-items-center d-flex flex-column justify-content-center px-0 ">
+        <img src="./images/line.webp" alt="" style="height: 5px; width: 100%;">
+        <div class="py-4">
+          <span class="fs-4 fw-semibold">
+            <strong class="fs-4 fw-bold text-black">Upgrade to Behance Pro today:</strong>&nbsp;Get advanced analytics,
+            a custom portfolio website, and more
+            features to grow your creative career.
+            <div class="btn border-0 text-primary fw-bold fs-5 ">Start your 7 day free trial</div>
+          </span>
+        </div>
+      </div>
+      <div class="footer container-fluid py-5 px-5 text-white column gap-5   " style="background-color: #000000ee;">
+        <div class="container d-flex mx-0 px-0 gap-4 justify-content-between mb-5">
+          <div class="me-5 py-5 mt-4">
+            <a href="">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 152.5 28.2"
+                aria-labelledby="IconBase-title-v-0-0-0-0-0-0-7-0-0-1-0-0 IconBase-description-v-0-0-0-0-0-0-7-0-0-1-0-0"
+                role="graphics-symbol img" width="100%" height="100%" class="StaticFooter-behanceLogo-jGq"
+                data-iid="v-0-0-0-0-0-0-7-0-0-1-0-0">
+                <title id="IconBase-title-v-0-0-0-0-0-0-7-0-0-1-0-0">Behance</title>
+                <desc id="IconBase-description-v-0-0-0-0-0-0-7-0-0-1-0-0"></desc>
+                <g><!--[-->
+                  <path
+                    d="M13.1 0c1.3 0 2.5.1 3.6.4 1.1.2 2 .6 2.8 1.1.8.5 1.4 1.2 1.8 2.1.4.9.6 2 .6 3.2 0 1.4-.3 2.6-1 3.5-.6.9-1.6 1.7-2.8 2.3 1.7.5 3 1.4 3.8 2.6.8 1.2 1.3 2.7 1.3 4.4 0 1.4-.3 2.6-.8 3.6s-1.3 1.9-2.2 2.5c-.9.6-2 1.1-3.2 1.4-1.2.3-2.4.5-3.6.5H0V0h13.1zm-.8 11.2c1.1 0 2-.3 2.7-.8.7-.5 1-1.4 1-2.5 0-.6-.1-1.2-.3-1.6-.2-.4-.5-.7-.9-1-.4-.2-.8-.4-1.3-.5-.5-.1-1-.1-1.6-.1H6.1v6.5h6.2zm.3 11.8c.6 0 1.2-.1 1.7-.2s1-.3 1.4-.6c.4-.3.7-.6 1-1.1.2-.5.4-1.1.4-1.8 0-1.4-.4-2.4-1.2-3.1-.8-.6-1.9-.9-3.2-.9H6.1V23h6.5zm19.3-.1c.8.8 2 1.2 3.6 1.2 1.1 0 2.1-.3 2.9-.8.8-.6 1.3-1.2 1.5-1.8h4.9c-.8 2.4-2 4.1-3.6 5.2-1.6 1-3.5 1.6-5.8 1.6-1.6 0-3-.3-4.3-.8-1.3-.5-2.3-1.2-3.2-2.2-.9-.9-1.6-2-2-3.3-.5-1.3-.7-2.7-.7-4.3 0-1.5.2-2.9.7-4.2.5-1.3 1.2-2.4 2.1-3.4.9-.9 2-1.7 3.2-2.2 1.3-.5 2.6-.8 4.2-.8 1.7 0 3.2.3 4.5 1 1.3.7 2.3 1.5 3.1 2.7.8 1.1 1.4 2.4 1.8 3.8.2 1.4.3 2.8.2 4.4H30.5c0 1.6.6 3.1 1.4 3.9zm6.3-10.5c-.7-.7-1.8-1.1-3.1-1.1-.9 0-1.6.2-2.2.5-.6.3-1 .7-1.4 1.1-.4.4-.6.9-.7 1.4-.1.5-.2.9-.2 1.3h9c-.2-1.5-.7-2.5-1.4-3.2zM52.8 0v10.4h.1c.7-1.2 1.6-2 2.7-2.5s2.1-.8 3.2-.8c1.5 0 2.7.2 3.6.6.9.4 1.7 1 2.2 1.7.5.7.9 1.6 1.1 2.6.2 1 .3 2.1.3 3.4v12.3h-5.5V16.4c0-1.7-.3-2.9-.8-3.7-.5-.8-1.4-1.2-2.7-1.2-1.5 0-2.6.5-3.2 1.3-.7.9-1 2.4-1 4.4v10.5h-5.5V0h5.5zM70 10.6c.6-.9 1.3-1.5 2.2-2.1.9-.5 1.9-.9 3-1.1 1.1-.2 2.2-.3 3.3-.3 1 0 2 .1 3.1.2 1 .1 2 .4 2.8.8.9.4 1.5 1 2.1 1.7.5.7.8 1.7.8 2.9v10.5c0 .9.1 1.8.2 2.6s.4 1.5.7 1.9h-5.6c-.2-.2-.3-.6-.4-.9-.1-.3-.1-.7-.1-1-.9.9-1.9 1.5-3.1 1.9-1.2.4-2.4.5-3.6.5-1 0-1.8-.1-2.7-.4-.8-.2-1.5-.6-2.2-1.1-.6-.5-1.1-1.1-1.5-1.9-.3-.8-.5-1.6-.5-2.7s.2-2.1.6-2.8c.4-.7.9-1.3 1.5-1.8.6-.4 1.4-.8 2.2-1 .8-.2 1.6-.4 2.5-.5l2.4-.3c.8-.1 1.5-.2 2.1-.3.6-.2 1.1-.4 1.5-.7.4-.3.5-.7.5-1.3 0-.6-.1-1.1-.3-1.4-.2-.3-.5-.6-.8-.8-.3-.2-.7-.3-1.1-.4-.4-.1-.9-.1-1.4-.1-1.1 0-1.9.2-2.5.7-.6.5-1 1.3-1.1 2.3h-5.5c0-1.2.4-2.3.9-3.1zm10.9 7.8c-.3.1-.7.2-1.1.3-.4.1-.8.1-1.3.2-.4.1-.9.1-1.3.2l-1.2.3c-.4.1-.8.3-1 .5-.3.2-.5.5-.7.8-.3.4-.3.8-.3 1.3s.1.9.3 1.2c.2.3.4.6.7.8.3.2.7.3 1.1.4.4.1.8.1 1.3.1 1.1 0 1.9-.2 2.5-.5.6-.4 1-.8 1.3-1.3.3-.5.5-1 .5-1.5.1-.5.1-.9.1-1.2v-2.1c-.3.2-.6.4-.9.5zM95.6 7.6v2.8h.1c.7-1.2 1.6-2 2.7-2.5s2.3-.8 3.4-.8c1.5 0 2.7.2 3.6.6 1 .4 1.7 1 2.2 1.7.5.7.9 1.6 1.2 2.6.2 1 .3 2.1.3 3.4v12.3h-5.5V16.4c0-1.7-.3-2.9-.8-3.7-.5-.8-1.4-1.3-2.8-1.3-1.5 0-2.6.6-3.3 1.5-.7.9-1 2.4-1 4.4v10.5h-5.5V7.6h5.4zm25.8 3.6c-.9 0-1.6.2-2.2.6-.6.4-1.1.9-1.5 1.6-.4.6-.6 1.3-.8 2.1-.2.8-.2 1.5-.2 2.3 0 .7.1 1.5.2 2.2.2.8.4 1.4.8 2 .4.6.8 1.1 1.4 1.5.6.4 1.3.6 2.2.6 1.3 0 2.3-.4 3.1-1.1.7-.7 1.2-1.7 1.3-3h5.3c-.4 2.7-1.4 4.7-3.1 6.1-1.7 1.4-3.9 2.1-6.6 2.1-1.5 0-2.9-.3-4.1-.8-1.3-.5-2.3-1.2-3.2-2.1-.9-.9-1.6-2-2.1-3.2-.5-1.3-.7-2.6-.7-4.1 0-1.6.2-3 .7-4.3.5-1.3 1.1-2.5 2-3.5.9-1 2-1.7 3.2-2.3 1.3-.5 2.7-.8 4.3-.8 1.2 0 2.3.2 3.4.5s2.1.8 2.9 1.4c.9.6 1.6 1.4 2.1 2.4.5.9.8 2.1.9 3.4h-5.4c-.2-2.4-1.5-3.6-3.9-3.6zm-92-9.3h11.2v2.7H29.4zm109.9 21c.8.8 2.1 1.2 3.6 1.2 1.1 0 2.1-.3 2.9-.8.8-.6 1.3-1.2 1.5-1.8h4.8c-.8 2.4-2 4.1-3.6 5.2-1.6 1-3.5 1.6-5.8 1.6-1.6 0-3-.3-4.3-.8-1.3-.5-2.3-1.2-3.2-2.2-.9-.9-1.6-2-2-3.3-.5-1.3-.7-2.7-.7-4.3 0-1.5.2-2.9.7-4.2.5-1.3 1.2-2.4 2.1-3.4.9-.9 2-1.7 3.2-2.2 1.3-.5 2.7-.8 4.2-.8 1.7 0 3.2.3 4.4 1 1.3.7 2.3 1.5 3.1 2.7.8 1.1 1.4 2.4 1.8 3.8.4 1.4.5 2.9.4 4.5h-14.5c0 1.5.6 3 1.4 3.8zm6.4-10.5c-.7-.7-1.8-1.1-3.1-1.1-.9 0-1.6.2-2.2.5-.6.3-1.1.7-1.4 1.1-.3.4-.6.9-.7 1.4-.1.5-.2.9-.2 1.3h9c-.3-1.5-.8-2.5-1.4-3.2z">
+                  </path><!--]-->
+                </g>
+              </svg>
+            </a>
+          </div>
+          <div class="py-5 mt-5 px-0 d-flex  gap-0 w-100" style="margin-left: 5rem; margin-right: -10rem;">
+            <div class="w-75 me-5">
+              <h3 class="fs-2 fw-bold text-light mb-5">Built For Creatives</h3>
+              <ul class="ul align-items-start justify-content-start" style="margin: 0; padding: 0;">
+                <li class=" mb-4 ">
+                  <a href="" class="text-decoration-none fw-semibold fs-4 ">
+                    <p style="color: #ffffffcc;">
+                      Try Behance Pro
+                    </p>
+                  </a>
+                </li>
+                <li class="mb-4">
+                  <a href="" class="text-decoration-none fw-semibold fs-4   ">
+                    <p style="color: #ffffffcc;">
+                      Find Inspiration
+                    </p>
+                  </a>
+                </li>
+                <li class="mb-4">
+                  <a href="" class="text-decoration-none fw-semibold fs-4   ">
+                    <p style="color: #ffffffcc;">
+                      Get Hired
+                    </p>
+                  </a>
+                </li>
+                <li class="mb-4">
+                  <a href="" class="text-decoration-none  fw-semibold fs-4   ">
+                    <p style="color: #ffffffcc;">
+                      Sell Creative Assets
+                    </p>
+                  </a>
+                </li>
+                <li class="">
+                  <a href="" class="text-decoration-none fw-semibold fs-4   ">
+                    <p style="color: #ffffffcc;">
+                      Sell Freelance Services
+                    </p>
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div class="w-75 me-0">
+              <h3 class="fs-2 fw-bold text-light mb-5">Find Talent</h3>
+              <ul class="ul align-items-start justify-content-start" style="margin: 0; padding: 0;">
+                <li class=" mb-4 ">
+                  <a href="" class="text-decoration-none fw-semibold fs-4 ">
+                    <p style="color: #ffffffcc;">
+                      Post a Job
+                    </p>
+                  </a>
+                </li>
+                <li class="mb-4">
+                  <a href="" class="text-decoration-none fw-semibold fs-4   ">
+                    <p style="color: #ffffffcc;">
+                      Graphic Designers
+                    </p>
+                  </a>
+                </li>
+                <li class="mb-4">
+                  <a href="" class="text-decoration-none fw-semibold fs-4   ">
+                    <p style="color: #ffffffcc;">
+                      Photographers
+                    </p>
+                  </a>
+                </li>
+                <li class="mb-4">
+                  <a href="" class="text-decoration-none  fw-semibold fs-4   ">
+                    <p style="color: #ffffffcc;">
+                      video Editors
+                    </p>
+                  </a>
+                </li>
+                <li class="">
+                  <a href="" class="text-decoration-none fw-semibold fs-4   ">
+                    <p style="color: #ffffffcc;">
+                      Web Designers
+                    </p>
+                  </a>
+                </li>
+                <li class="">
+                  <a href="" class="text-decoration-none fw-semibold fs-4   ">
+                    <p style="color: #ffffffcc;">
+                      Illustrators
+                    </p>
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div class="w-75 me-0">
+              <h3 class="fs-2 fw-bold text-light mb-5">Behance</h3>
+              <ul class="ul align-items-start justify-content-start" style="margin: 0; padding: 0;">
+                <li class=" mb-4 ">
+                  <a href="" class="text-decoration-none fw-semibold fs-4 ">
+                    <p style="color: #ffffffcc;">
+                      About Behance
+                    </p>
+                  </a>
+                </li>
+                <li class="mb-4">
+                  <a href="" class="text-decoration-none fw-semibold fs-4   art " style="color: #ffffffcc;">
+                    <p style="color: #ffffffcc;">
+                      Adobe Portfolio
+                    </p>
+                  </a>
+                </li>
+                <li class="mb-4">
+                  <a href="" class="text-decoration-none fw-semibold fs-4   ">
+                    <p style="color: #ffffffcc;">
+                      Download the App
+                    </p>
+                  </a>
+                </li>
+                <li class="mb-4">
+                  <a href="" class="text-decoration-none  fw-semibold fs-4   ">
+                    <p style="color: #ffffffcc;">
+                      Blog
+                    </p>
+                  </a>
+                </li>
+                <li class="">
+                  <a href="" class="text-decoration-none fw-semibold fs-4   ">
+                    <p style="color: #ffffffcc;">
+                      Careers
+                    </p>
+                  </a>
+                </li>
+                <li class="">
+                  <a href="" class="text-decoration-none fw-semibold fs-4   ">
+                    <p style="color: #ffffffcc;">
+                      Help Center
+                    </p>
+                  </a>
+                </li>
+                <li class="">
+                  <a href="" class="text-decoration-none fw-semibold fs-4   ">
+                    <p style="color: #ffffffcc;">
+                      Contact Us
+                    </p>
+                  </a>
+                </li>
+                <li class="">
+                  <a href="" class="text-decoration-none fw-semibold fs-4   ">
+                    <p style="color: #ffffffcc;">
+                      Login
+                    </p>
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div class="w-75">
+              <h3 class="fs-2 fw-bold text-light mb-5">Social</h3>
+              <ul class="ul align-items-start justify-content-start" style="margin: 0; padding: 0;">
+                <li class=" mb-4 ">
+                  <a href="" class="text-decoration-none fw-semibold fs-4 ">
+                    <p style="color: #ffffffcc;" class="align-items-center d-flex gap-2   ">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 47 47" class="FooterLinks-icon-Fzx"
+                        customiconfillclass="StaticFooter-iconFillClass-zNl" aria-hidden="true">
+                        <path
+                          d="M23.5 47a23.506 23.506 0 0 1-9.147-45.153 23.506 23.506 0 0 1 18.294 43.306A23.353 23.353 0 0 1 23.5 47Zm1.548-38.67h-1.577c-4.113.008-4.649.027-6.254.1a11.142 11.142 0 0 0-3.68.713 7.761 7.761 0 0 0-4.428 4.442 11.248 11.248 0 0 0-.7 3.685c-.07 1.593-.086 2.126-.079 6.253s.027 4.65.1 6.255a11.162 11.162 0 0 0 .713 3.679 7.76 7.76 0 0 0 4.445 4.429 11.231 11.231 0 0 0 3.684.7c1.424.062 2 .081 4.64.081h1.618c4.107-.008 4.644-.026 6.255-.1a11.213 11.213 0 0 0 3.679-.713 7.751 7.751 0 0 0 4.427-4.445 11.156 11.156 0 0 0 .7-3.682c.072-1.629.088-2.17.08-6.255s-.027-4.626-.1-6.253a11.175 11.175 0 0 0-.712-3.681 7.751 7.751 0 0 0-4.444-4.428 11.171 11.171 0 0 0-3.684-.7c-1.437-.061-2.017-.08-4.683-.08Zm-3.214 27.61c-2.6 0-3.137-.023-4.438-.079a8.416 8.416 0 0 1-2.818-.517 5.025 5.025 0 0 1-2.885-2.873 8.434 8.434 0 0 1-.527-2.817c-.075-1.6-.091-2.08-.1-6.129-.009-4.033.006-4.515.076-6.128a8.418 8.418 0 0 1 .516-2.817 5.019 5.019 0 0 1 2.873-2.88 8.4 8.4 0 0 1 2.815-.527c1.579-.075 2.055-.092 6.129-.1h1.757c2.454 0 3 .019 4.374.079a8.382 8.382 0 0 1 2.816.516 5.022 5.022 0 0 1 2.885 2.875 8.348 8.348 0 0 1 .527 2.814c.077 1.612.094 2.094.1 6.129.007 4.073-.007 4.55-.076 6.129a8.431 8.431 0 0 1-.516 2.818 5.03 5.03 0 0 1-2.875 2.884 8.417 8.417 0 0 1-2.814.527c-1.582.075-2.058.091-6.131.1ZM23.5 15.71h-.017a7.79 7.79 0 0 0 .017 15.579h.015A7.79 7.79 0 0 0 23.5 15.71Zm8.077-2.143a1.821 1.821 0 1 0 1.823 1.819 1.823 1.823 0 0 0-1.824-1.817ZM23.5 28.556a5.057 5.057 0 0 1-.008-10.113h.01a5.057 5.057 0 0 1 .01 10.113Z">
+                        </path>
+                      </svg>
+                      Instagram
+                    </p>
+                  </a>
+                </li>
+                <li class="mb-4">
+                  <a href="" class="text-decoration-none fw-semibold fs-4   ">
+                    <p style="color: #ffffffcc;" class="align-items-center d-flex gap-2   ">
+                      <svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                        viewBox="0 0 20 20" xml:space="preserve" class="FooterLinks-icon-Fzx" aria-hidden="true">
+                        <path class="" d="M20,10c0,5.5-4.5,10-10,10S0,15.5,0,10S4.5,0,10,0S20,4.5,20,10z"></path>
+                        <path class="Twitter-icon-o8D
+                            StaticFooter-iconFillClass-zNl"
+                          d="M17.5,6.3c-0.5,0.2-1,0.3-1.7,0.5c0.7-0.3,1-0.8,1.2-1.5c-0.5,0.3-1.2,0.5-1.8,0.7c-0.5-0.5-1.2-0.8-2-0.8c-1.5,0-2.8,1.3-2.8,2.8c0,0.2,0,0.5,0,0.7C8,8.5,5.8,7.3,4.5,5.7c-0.2,0.5-0.3,1-0.3,1.5c0,1,0.5,1.8,1.3,2.3C5,9.5,4.7,9.3,4.2,9.2l0,0c0,1.3,1,2.5,2.3,2.8c-0.2,0-0.5,0.2-0.7,0.2s-0.3,0-0.5,0c0.3,1.2,1.3,1.8,2.7,2c-1,0.8-2.2,1.3-3.5,1.3c-0.2,0-0.5,0-0.7,0c1.3,0.8,2.8,1.2,4.3,1.2c5.2,0,8-4.3,8-8c0-0.2,0-0.3,0-0.3C16.7,7.5,17.2,7,17.5,6.3z">
+                        </path>
+                      </svg>
+                      Twitter
+                    </p>
+                  </a>
+                </li>
+                <li class="mb-4">
+                  <a href="" class="text-decoration-none fw-semibold fs-4   ">
+                    <p style="color: #ffffffcc;" class="align-items-center d-flex gap-2   ">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"
+                        aria-labelledby="IconBase-title-v-0-0-0-0-0-0-7-0-0-5-0-2-0-0 IconBase-description-v-0-0-0-0-0-0-7-0-0-5-0-2-0-0"
+                        role="graphics-symbol img" width="100%" height="100%" class="FooterLinks-icon-Fzx"
+                        aria-hidden="true" data-iid="v-0-0-0-0-0-0-7-0-0-5-0-2-0-0">
+                        <title id="IconBase-title-v-0-0-0-0-0-0-7-0-0-5-0-2-0-0">Pinterest</title>
+                        <desc id="IconBase-description-v-0-0-0-0-0-0-7-0-0-5-0-2-0-0"></desc>
+                        <g><!--[-->
+                          <path class="" d="M20,10c0,5.5-4.5,10-10,10S0,15.5,0,10S4.5,0,10,0S20,4.5,20,10z"></path>
+                          <path class="Pinterest-icon-qlR StaticFooter-iconFillClass-zNl" d="M7.4,19.7c0,0,0.8-1.2,0.9-2C8.5,17.2,9,14.8,9,14.8c0.3,0.7,1.3,1.2,2.5,1.2c3.2,0,5.3-3,5.3-6.8
+          c0-3-2.5-5.7-6.3-5.7c-4.8,0-7.2,3.3-7.2,6.2c0,1.7,0.7,3.3,2,3.8c0.2,0.2,0.5,0,0.5-0.3C5.8,13,6,12.5,6,12.3C6,12,6,12,5.8,11.8
+          c-0.3-0.5-0.7-1.2-0.7-2C5.2,7.3,7,5,10.2,5c2.7,0,4.2,1.7,4.2,3.8c0,2.8-1.3,5.3-3.2,5.3c-1,0-1.8-0.8-1.5-2
+          c0.3-1.3,0.8-2.7,0.8-3.5S10,7.2,9.2,7.2c-1,0-2,1.2-2,2.7c0,1,0.3,1.5,0.3,1.5S6.3,16,6.2,16.8C6,17.5,6,18.5,6,19.2
+          c0,0,0.5,0.2,0.7,0.3c0.1,0,0.3,0.1,0.4,0.1C7.3,19.6,7.4,19.7,7.4,19.7z"></path><!--]-->
+                        </g>
+                      </svg>
+                      Pinterest
+                    </p>
+                  </a>
+                </li>
+                <li class="mb-4">
+                  <a href="" class="text-decoration-none  fw-semibold fs-4   ">
+                    <p style="color: #ffffffcc;" class="align-items-center d-flex gap-2">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50"
+                        aria-labelledby="IconBase-title-v-0-0-0-0-0-0-7-0-0-5-0-3-0-0 IconBase-description-v-0-0-0-0-0-0-7-0-0-5-0-3-0-0"
+                        role="graphics-symbol img" width="100%" height="100%" class="FooterLinks-icon-Fzx"
+                        aria-hidden="true" data-iid="v-0-0-0-0-0-0-7-0-0-5-0-3-0-0">
+                        <title id="IconBase-title-v-0-0-0-0-0-0-7-0-0-5-0-3-0-0">Facebook</title>
+                        <desc id="IconBase-description-v-0-0-0-0-0-0-7-0-0-5-0-3-0-0"></desc>
+                        <g><!--[-->
+                          <path
+                            d="M25,3C12.85,3,3,12.85,3,25c0,11.03,8.125,20.137,18.712,21.728V30.831h-5.443v-5.783h5.443v-3.848 c0-6.371,3.104-9.168,8.399-9.168c2.536,0,3.877,0.188,4.512,0.274v5.048h-3.612c-2.248,0-3.033,2.131-3.033,4.533v3.161h6.588 l-0.894,5.783h-5.694v15.944C38.716,45.318,47,36.137,47,25C47,12.85,37.15,3,25,3z"
+                            class="FacebookSimplified-icon-qXb StaticFooter-iconClass-JdV"></path><!--]-->
+                        </g>
+                      </svg>
+                      Facebook
+                    </p>
+                  </a>
+                </li>
+                <li class="">
+                  <a href="" class="text-decoration-none fw-semibold fs-4   ">
+                    <p style="color: #ffffffcc;" class=" d-flex align-items-center gap-2">
+                      <svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                        viewBox="0 0 20 20" xml:space="preserve" class="FooterLinks-icon-Fzx" aria-hidden="true">
+                        <path class="" d="M20,10c0,5.5-4.5,10-10,10S0,15.5,0,10S4.5,0,10,0S20,4.5,20,10z"></path>
+                        <path class="LinkedIn-icon-bjP StaticFooter-iconFillClass-zNl"
+                          d="M7.5,5.2c0-0.8-0.7-1.5-1.7-1.5S4.2,4.3,4.2,5.2s0.7,1.5,1.7,1.5l0,0C6.8,6.7,7.5,6,7.5,5.2z">
+                        </path>
+                        <rect class="LinkedIn-icon-bjP StaticFooter-iconFillClass-zNl" x="4.7" y="8" width="2.5"
+                          height="7"></rect>
+                        <path class="LinkedIn-icon-bjP StaticFooter-iconFillClass-zNl"
+                          d="M16.2,11.2c0-2.3-1.2-3.7-2.8-3.7c-1,0-1.8,0.7-2,1.5l-0.2-1H8.7c0,0.3,0,1.7,0,1.7V15h2.5v-3.8c0-1,0.5-1.7,1.2-1.7c0.8,0,1.3,0.3,1.3,1.7v3.7h2.5V11.2z">
+                        </path>
+                      </svg>
+                      LinkedIn
+                    </p>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="container-fluid" style="border-top: 1px solid gray;">
+          <div>
+            <div class="d-flex align-items-center gap-5">
+              <a href="">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 15.619"
+                  aria-labelledby="IconBase-title-v-0-0-0-0-0-0-7-0-0-6-0-0 IconBase-description-v-0-0-0-0-0-0-7-0-0-6-0-0"
+                  role="graphics-symbol img" width="100px" height="100px" class="white" aria-hidden="true"
+                  data-iid="v-0-0-0-0-0-0-7-0-0-6-0-0">
+                  <title id="IconBase-title-v-0-0-0-0-0-0-7-0-0-6-0-0">Adobe, Inc.</title>
+                  <desc id="IconBase-description-v-0-0-0-0-0-0-7-0-0-6-0-0"></desc>
+                  <g><!--[-->
+                    <path
+                      d="M179.682,34.616l-.647,2a.145.145,0,0,1-.148.107h-1.564c-.094,0-.122-.053-.107-.132l2.7-7.78a2.513,2.513,0,0,0,.132-.823.089.089,0,0,1,.081-.094h2.157c.067,0,.094.013.108.081l3.06,8.629c.026.067.013.12-.067.12h-1.75a.132.132,0,0,1-.149-.094l-.688-2.009ZM182.3,32.93c-.264-.89-.808-2.522-1.058-3.479h-.013c-.216.9-.7,2.38-1.058,3.479Z"
+                      transform="translate(-153.778 -24.202)"></path>
+                    <path
+                      d="M241.14,28.636a3.573,3.573,0,0,1,3.91-3.541c.107,0,.242.015.444.028V22.46a.085.085,0,0,1,.094-.094h1.7c.067,0,.081.026.081.081v7.969a7.51,7.51,0,0,0,.054.984c0,.067-.013.094-.094.122a6.793,6.793,0,0,1-2.657.538A3.226,3.226,0,0,1,241.14,28.636Zm4.355-1.915a1.389,1.389,0,0,0-.5-.067,1.8,1.8,0,0,0-1.928,1.887,1.687,1.687,0,0,0,1.793,1.915,1.9,1.9,0,0,0,.633-.081Z"
+                      transform="translate(-209.252 -19.408)"></path>
+                    <path
+                      d="M303.016,46.411a3.328,3.328,0,1,1-6.646.041,3.3,3.3,0,0,1,3.356-3.492A3.212,3.212,0,0,1,303.016,46.411Zm-4.746.015c0,1.19.553,1.941,1.455,1.941.783,0,1.375-.674,1.375-1.915,0-1.058-.431-1.928-1.455-1.928C298.864,44.524,298.27,45.225,298.27,46.426Z"
+                      transform="translate(-257.179 -37.279)"></path>
+                    <path
+                      d="M356.658,22.37c.108,0,.132.013.132.108v2.764a4.3,4.3,0,0,1,1.135-.144,3.086,3.086,0,0,1,3.236,3.209,3.743,3.743,0,0,1-4.044,3.761A7.063,7.063,0,0,1,355,31.759a.156.156,0,0,1-.081-.132V22.464c0-.067.026-.094.094-.094Zm.926,4.314a2.71,2.71,0,0,0-.793.108v3.654a2.064,2.064,0,0,0,.5.054,1.856,1.856,0,0,0,1.954-2.023,1.58,1.58,0,0,0-1.656-1.792Z"
+                      transform="translate(-307.986 -19.412)"></path>
+                    <path
+                      d="M409.443,46.941c.067.768.607,1.4,1.928,1.4a4.176,4.176,0,0,0,1.658-.309c.041-.028.081-.013.081.067v1.28c0,.1-.026.132-.094.163a4.53,4.53,0,0,1-2.063.4,3.161,3.161,0,0,1-3.424-3.41,3.286,3.286,0,0,1,3.262-3.56,2.748,2.748,0,0,1,2.844,2.909,4.281,4.281,0,0,1-.067.9.114.114,0,0,1-.107.107,12.3,12.3,0,0,1-1.39.054Zm1.753-1.308a4.486,4.486,0,0,0,.674-.026v-.1a1.1,1.1,0,0,0-1.147-1.058,1.278,1.278,0,0,0-1.295,1.19Z"
+                      transform="translate(-353.639 -37.288)"></path>
+                    <path d="M84.13,0h6.523V15.619Z" transform="translate(-73.005)"></path>
+                    <path d="M6.529,0H0V15.619Z"></path>
+                    <path d="M48.032,43.53l4.156,9.862H49.465l-1.243-3.141H45.18Z"
+                      transform="translate(-39.205 -37.774)">
+                    </path><!--]-->
+                  </g>
+                </svg>
+              </a>
+              <div class="fw-bold fs-5 mt-0">
+                <span>&copy;</span>
+                2025 Adobe Inc. All rights reserved.
+              </div>
+            </div>
+            <ul class="ul d-flex gap-5 align-items-center" style="margin-left:100px ;">
+              <li>
+                <p>
+                  <button class="btn text-light fw-bold fs-5 ">English</button>
+                </p>
+              </li>
+              <li>
+                <a href="" class="text-decoration-none art text-light">
+                  <p class=" text-light fw-bold fs-5">TOU</p>
+                </a>
+              </li>
+              <li>
+                <a href="" class="text-decoration-none art text-light">
+                  <p class=" text-light fw-bold fs-5">Privacy</p>
+                </a>
+              </li>
+              <li>
+                <a href="" class="text-decoration-none art text-light">
+                  <p class=" text-light fw-bold fs-5">Community</p>
+                </a>
+              </li>
+              <li>
+                <a href="" class="text-decoration-none art text-light">
+                  <p class=" text-light fw-bold fs-5">Cookie Preferences</p>
+                </a>
+              </li>
+              <li>
+                <a href="art" class="text-decoration-none art text-light">
+                  <p class=" text-light fw-bold fs-5">Do not share or sell my personal information</p>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </footer>
 
 
 
@@ -262,6 +1380,5 @@
     crossorigin="anonymous"></script>
 </body>
 
-</body>
 
 </html>
